@@ -143,7 +143,7 @@ For quick testing during review or demonstration:
 
 ## 👤 Author
 
-Developed with ❤️ by **Anindya Ingle**
+Developed with by **Anindya Ingle**
 - **GitHub**: [@anindyaingle20](https://github.com/anindyaingle20)
 - **Project Repository**: [FINAL-YEAR-PROJECT](https://github.com/anindyaingle20/FINAL-YEAR-PROJECT.git)
 
